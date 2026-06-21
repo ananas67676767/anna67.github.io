@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анна Щербина | Студентка по землеустройству</title>
+    <style>
+        :root {
+            --primary: #2c5e3a;       /* Тёмно-зелёный — цвет земли, природы */
+            --secondary: #f0f4f3;     /* Светлый фон карточек */
+            --text-dark: #2b3238;
+            --text-light: #5a6b72;
+            --accent: #ff9f1c;        /* Оранжевый акцент для кнопок */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: #fff;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .name-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            font-size: 15px;
+            color: var(--text-light);
+            transition: color 0.3s;
+        }
+        .nav-links a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 30px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: #1e452a; }
+
+        /* Sections */
+        .section { padding: 60px 0; }
+        .section-title {
+            font-size: 28px;
+            color: var(--text-dark);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: var(--secondary);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .skill-card span {
+            display: block;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: var(--secondary);
+            padding: 25px;
+            border-radius: 8px;
+        }
+        .project-card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        .project-card p { color: var(--text-light); }
+
+        /* Contact */
+        .contact-info {
+            text-align: center;
+            background: #f9f9f9;
+            padding: 40px;
+            border-radius: 8px;
+        }
+        .contact-info p { margin-bottom: 10px; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--text-light);
+            border-top: 1px solid #eee;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .header-content { flex-direction: column; gap: 15px; }
+            .nav-links a { margin: 0 10px; }
+            .hero h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <div class="name-title">Анна Щербина</div>
+        <nav class="nav-links">
+            <a href="#about">О себе</a>
+            <a href="#skills">Навыки</a>
+            <a href="#projects">Проекты</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Студентка по землеустройству и геодезии</h1>
+        <p>Изучаю кадастр, топографическую съёмку и работу с ГИС. Готова к учебной и производственной практике, стажировкам и проектным задачам.</p>
+        <a href="#contacts" class="btn">Связаться со мной</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title">О себе</h2>
+        <p style="max-width: 700px; margin: 0 auto; color: var(--text-light); text-align: center;">
+            Я учусь на 2-м курсе по специальности «Землеустройство». На занятиях осваиваю работу с геодезическим оборудованием, обработку полевых измерений, оформление межевых планов и работу (QGIS, AutoCAD). Хочу применить знания на практике и стать частью команды, которая решает реальные задачи в области землеустройства.
+        </p>
+    </div>
+</section>
+
+<section id="skills" class="section" style="background: #fcfcfc;">
+    <div class="container">
+        <h2 class="section-title">Мои навыки</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <span>Геодезические измерения</span>
+                <p>Работа с тахеометром, нивелиром, GPS-приёмником</p>
+            </div>
+            <div class="skill-card">
+                <span>Обработка данных</span>
+                <p>CREDO, Topcon Tools, Excel для расчётов</p>
+            </div>
+            <div class="skill-card">
+                <span>Картография и ГИС</span>
+                <p>QGIS, AutoCAD, построение планов и схем</p>
+            </div>
+            <div class="skill-card">
+                <span>Кадастровые работы</span>
+                <p>Межевые планы, схемы расположения участков</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <div class="container">
+        <h2 class="section-title">Учебные проекты</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Топографическая съёмка участка</h3>
+                <p>Выполнила съёмку участка 12 соток, построила план в AutoCAD, рассчитала площадь и отметки рельефа.</p>
+            </div>
+            <div class="project-card">
+                <h3>Межевой план (учебный)</h3>
+                <p>Подготовила межевой план по условным данным, отработала заполнение разделов и формирование XML.</p>
+            </div>
+            <div class="project-card">
+                <h3>Анализ землепользования</h3>
+                <p>На основе открытых данных изучила структуру землепользования района, подготовила карту в QGIS.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacts" class="section">
+    <div class="container">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contact-info">
+            <p>📧 Email: anna.shcherbina.008@mail.ru>
+            <p>📱 Телефон: +7 (909) 977 44 17</p>
+            <p>💼 Telegram: @суюсую67</p>
+            <p>📄 Резюме: <a href="#" style="color: var(--primary); font-weight: 600;">скачать PDF</a></p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Анна Щербина. Портфолио студента.</p>
+        <p style="font-size: 13px; margin-top: 8px; opacity: 0.6;">
+            Сайт-визитка для поиска практики и стажировок.
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
